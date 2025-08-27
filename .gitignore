@@ -1,0 +1,46 @@
+# Byte-compiled / optimized / DLL files
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Virtual environments
+.env/
+.venv/
+venv/
+ENV/
+
+# OS / Editor
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.code-workspace
+
+# Logs
+*.log
+
+# Data & large artifacts (do NOT push full dataset/models)
+Dataset/
+testImages/
+model/*.h5
+model/*.hdf5
+model/*.h5.zip
+model/*.pckl
+model/*.pickle
+model/*.npy
+model/*.npz
+model/*.rar
+model/history*
+model/*weights*.h5
+
+# Keep small, necessary metadata if you want
+# !model/model.json
+
+# Caches
+*.cache
+**/.ipynb_checkpoints
+
+# Build
+build/
+dist/
+*.egg-info/
